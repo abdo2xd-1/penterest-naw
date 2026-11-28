@@ -14,7 +14,8 @@
     "Retro Cassette‑Case Handheld Gaming Console – ESP8266 Mini Arcade",
     "DIY IR‑Remote Mini RC Car with Neon Light Trail – Fast & Fun!",
     "Biometric RFID Dual‑Auth Smart Lock with ESP32‑Cam",
-    "Voice-Activated Smart Curtain Controller with ESP8266 Relay"
+    "Voice-Activated Smart Curtain Controller with ESP8266 Relay",
+    "Bluetooth Mini RC Car with Real‑Time Speedometer & LED Tachometer"
   ],
   "photo_ids": [
     3921632,
@@ -28,6 +29,7 @@
     22764753,
     8294600,
     10084204,
-    35686439
+    35686439,
+    36389512
   ]
 }
