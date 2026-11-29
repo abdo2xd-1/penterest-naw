@@ -16,7 +16,8 @@
     "Biometric RFID Dual‑Auth Smart Lock with ESP32‑Cam",
     "Voice-Activated Smart Curtain Controller with ESP8266 Relay",
     "Bluetooth Mini RC Car with Real‑Time Speedometer & LED Tachometer",
-    "Wi‑Fi Smart Outlet Switch with Energy Monitor – ESP8266 Relay Hack"
+    "Wi‑Fi Smart Outlet Switch with Energy Monitor – ESP8266 Relay Hack",
+    "Foldable Solar Power Bank with Dual USB‑C & Qi Wireless Charging"
   ],
   "photo_ids": [
     3921632,
@@ -32,6 +33,7 @@
     10084204,
     35686439,
     36389512,
-    35673108
+    35673108,
+    35486164
   ]
 }
