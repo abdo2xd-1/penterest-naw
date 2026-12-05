@@ -27,7 +27,8 @@
     "Ultrasonic Perimeter Guard with SMS Alerts – DIY Home Security",
     "Morse‑Code Audio Visualizer: Speak, See & Sync RGB LED Matrix",
     "Wi‑Fi Relay‑Powered Smart Garage Door Opener with Real‑Time Alerts",
-    "Hybrid Hand‑Crank & Solar Emergency Power Bank with BLE Status"
+    "Hybrid Hand‑Crank & Solar Emergency Power Bank with BLE Status",
+    "Wi‑Fi Relay‑Powered Smart Pet Door with Auto‑Lock & Phone Alerts"
   ],
   "photo_ids": [
     3921632,
@@ -54,6 +55,7 @@
     20258916,
     18211226,
     33117283,
-    10068452
+    10068452,
+    35673123
   ]
 }
