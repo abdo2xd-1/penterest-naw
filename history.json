@@ -28,7 +28,8 @@
     "Morse‑Code Audio Visualizer: Speak, See & Sync RGB LED Matrix",
     "Wi‑Fi Relay‑Powered Smart Garage Door Opener with Real‑Time Alerts",
     "Hybrid Hand‑Crank & Solar Emergency Power Bank with BLE Status",
-    "Wi‑Fi Relay‑Powered Smart Pet Door with Auto‑Lock & Phone Alerts"
+    "Wi‑Fi Relay‑Powered Smart Pet Door with Auto‑Lock & Phone Alerts",
+    "Bluetooth Bass‑Boost Portable Amp with Adjustable EQ & LED VU Meter"
   ],
   "photo_ids": [
     3921632,
@@ -56,6 +57,7 @@
     18211226,
     33117283,
     10068452,
-    35673123
+    35673123,
+    14555249
   ]
 }
