@@ -36,7 +36,8 @@
     "AI‑Powered 3‑D RGB LED Matrix Visualizer with Voice‑Controlled Themes",
     "Bluetooth‑Controlled Mini RC Car with Real‑Time BLE Telemetry & Light Show",
     "Smart Coffee Table with RGB LED Matrix Music Visualizer & Touch Controls",
-    "Bluetooth‑Synced RGB LED Matrix Bike Wheel Visualizer – Ride to the Beat"
+    "Bluetooth‑Synced RGB LED Matrix Bike Wheel Visualizer – Ride to the Beat",
+    "Polaroid‑Shell Retro Handheld Console – ESP32‑S2 Mini Arcade"
   ],
   "photo_ids": [
     3921632,
@@ -72,6 +73,7 @@
     11158025,
     36955591,
     35686445,
-    11303469
+    11303469,
+    3584997
   ]
 }
