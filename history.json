@@ -37,7 +37,8 @@
     "Bluetooth‑Controlled Mini RC Car with Real‑Time BLE Telemetry & Light Show",
     "Smart Coffee Table with RGB LED Matrix Music Visualizer & Touch Controls",
     "Bluetooth‑Synced RGB LED Matrix Bike Wheel Visualizer – Ride to the Beat",
-    "Polaroid‑Shell Retro Handheld Console – ESP32‑S2 Mini Arcade"
+    "Polaroid‑Shell Retro Handheld Console – ESP32‑S2 Mini Arcade",
+    "Teensy‑Powered Retro TV‑Remote Mini Arcade – Pocket Gaming on the Go"
   ],
   "photo_ids": [
     3921632,
@@ -74,6 +75,7 @@
     36955591,
     35686445,
     11303469,
-    3584997
+    3584997,
+    11220594
   ]
 }
