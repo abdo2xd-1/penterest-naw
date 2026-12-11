@@ -38,7 +38,8 @@
     "Smart Coffee Table with RGB LED Matrix Music Visualizer & Touch Controls",
     "Bluetooth‑Synced RGB LED Matrix Bike Wheel Visualizer – Ride to the Beat",
     "Polaroid‑Shell Retro Handheld Console – ESP32‑S2 Mini Arcade",
-    "Teensy‑Powered Retro TV‑Remote Mini Arcade – Pocket Gaming on the Go"
+    "Teensy‑Powered Retro TV‑Remote Mini Arcade – Pocket Gaming on the Go",
+    "Solar‑Powered OLED Mini Weather & Clock Station with Bluetooth Sync"
   ],
   "photo_ids": [
     3921632,
@@ -76,6 +77,7 @@
     35686445,
     11303469,
     3584997,
-    11220594
+    11220594,
+    3306057
   ]
 }
