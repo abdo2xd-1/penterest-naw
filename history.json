@@ -39,7 +39,8 @@
     "Bluetooth‑Synced RGB LED Matrix Bike Wheel Visualizer – Ride to the Beat",
     "Polaroid‑Shell Retro Handheld Console – ESP32‑S2 Mini Arcade",
     "Teensy‑Powered Retro TV‑Remote Mini Arcade – Pocket Gaming on the Go",
-    "Solar‑Powered OLED Mini Weather & Clock Station with Bluetooth Sync"
+    "Solar‑Powered OLED Mini Weather & Clock Station with Bluetooth Sync",
+    "Bluetooth Mesh Swarm Mini RC Car – Sync Lights & Moves!"
   ],
   "photo_ids": [
     3921632,
@@ -78,6 +79,7 @@
     11303469,
     3584997,
     11220594,
-    3306057
+    3306057,
+    20849400
   ]
 }
