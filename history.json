@@ -44,7 +44,8 @@
     "Wi‑Fi Smart Vent Controller: Auto‑Adjust Windows with Temp & Humidity",
     "Wi‑Fi Relay‑Powered Smart Pet Feeder with Portion Scheduler",
     "KERS‑Powered Mini RC Car with OLED Speedometer – Harvest Motion Energy",
-    "Magnetic‑Levitation Mini RC Car with Hall‑Sensor Speed Boost"
+    "Magnetic‑Levitation Mini RC Car with Hall‑Sensor Speed Boost",
+    "GPS‑Enabled Bluetooth Mini RC Car with Real‑Time Tracker"
   ],
   "photo_ids": [
     3921632,
@@ -88,6 +89,7 @@
     9518247,
     8473442,
     41377556,
-    35673127
+    35673127,
+    35673113
   ]
 }
