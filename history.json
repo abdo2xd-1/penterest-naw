@@ -45,7 +45,8 @@
     "Wi‑Fi Relay‑Powered Smart Pet Feeder with Portion Scheduler",
     "KERS‑Powered Mini RC Car with OLED Speedometer – Harvest Motion Energy",
     "Magnetic‑Levitation Mini RC Car with Hall‑Sensor Speed Boost",
-    "GPS‑Enabled Bluetooth Mini RC Car with Real‑Time Tracker"
+    "GPS‑Enabled Bluetooth Mini RC Car with Real‑Time Tracker",
+    "USB‑Powered 32×32 RGB LED Matrix Spectral Visualizer for Guitar & PC"
   ],
   "photo_ids": [
     3921632,
@@ -90,6 +91,7 @@
     8473442,
     41377556,
     35673127,
-    35673113
+    35673113,
+    6648191
   ]
 }
