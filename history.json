@@ -48,7 +48,8 @@
     "GPS‑Enabled Bluetooth Mini RC Car with Real‑Time Tracker",
     "USB‑Powered 32×32 RGB LED Matrix Spectral Visualizer for Guitar & PC",
     "Bluetooth-Driven Adaptive Bass Cabinet with LED Waveform Visualizer",
-    "Film‑Camera‑Shell Retro Handheld Console – RP2040 Pocket Arcade"
+    "Film‑Camera‑Shell Retro Handheld Console – RP2040 Pocket Arcade",
+    "Walkman‑Shell Retro Mini Gaming Console with RP2040 – Pocket Arcade"
   ],
   "photo_ids": [
     3921632,
@@ -96,6 +97,7 @@
     35673113,
     6648191,
     35673124,
-    7422083
+    7422083,
+    9227660
   ]
 }
