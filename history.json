@@ -51,7 +51,8 @@
     "Film‑Camera‑Shell Retro Handheld Console – RP2040 Pocket Arcade",
     "Walkman‑Shell Retro Mini Gaming Console with RP2040 – Pocket Arcade",
     "OLED Mini Weather & Clock Hub with Air Quality & Auto-Brightness",
-    "Wi‑Fi Relay‑Powered Smart Plant Watering Hub – Auto‑Moisture Control"
+    "Wi‑Fi Relay‑Powered Smart Plant Watering Hub – Auto‑Moisture Control",
+    "Beat‑Sync LED Fountain: RGB Matrix & Water Flow Visualizer"
   ],
   "photo_ids": [
     3921632,
@@ -102,6 +103,7 @@
     7422083,
     9227660,
     6477199,
-    38422719
+    38422719,
+    28240604
   ]
 }
