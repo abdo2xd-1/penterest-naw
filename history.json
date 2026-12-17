@@ -49,7 +49,8 @@
     "USB‑Powered 32×32 RGB LED Matrix Spectral Visualizer for Guitar & PC",
     "Bluetooth-Driven Adaptive Bass Cabinet with LED Waveform Visualizer",
     "Film‑Camera‑Shell Retro Handheld Console – RP2040 Pocket Arcade",
-    "Walkman‑Shell Retro Mini Gaming Console with RP2040 – Pocket Arcade"
+    "Walkman‑Shell Retro Mini Gaming Console with RP2040 – Pocket Arcade",
+    "OLED Mini Weather & Clock Hub with Air Quality & Auto-Brightness"
   ],
   "photo_ids": [
     3921632,
@@ -98,6 +99,7 @@
     6648191,
     35673124,
     7422083,
-    9227660
+    9227660,
+    6477199
   ]
 }
