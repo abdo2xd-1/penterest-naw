@@ -53,7 +53,8 @@
     "OLED Mini Weather & Clock Hub with Air Quality & Auto-Brightness",
     "Wi‑Fi Relay‑Powered Smart Plant Watering Hub – Auto‑Moisture Control",
     "Beat‑Sync LED Fountain: RGB Matrix & Water Flow Visualizer",
-    "Smart Laundry Bin Monitor: Wi‑Fi Relay & Load Cell Alerts"
+    "Smart Laundry Bin Monitor: Wi‑Fi Relay & Load Cell Alerts",
+    "NFC‑Unlockable Speed‑Mode Mini RC Car with LED Mood Trail"
   ],
   "photo_ids": [
     3921632,
@@ -106,6 +107,7 @@
     6477199,
     38422719,
     28240604,
-    35686431
+    35686431,
+    35686436
   ]
 }
