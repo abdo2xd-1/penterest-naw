@@ -55,7 +55,8 @@
     "Beat‑Sync LED Fountain: RGB Matrix & Water Flow Visualizer",
     "Smart Laundry Bin Monitor: Wi‑Fi Relay & Load Cell Alerts",
     "NFC‑Unlockable Speed‑Mode Mini RC Car with LED Mood Trail",
-    "360° Ultrasonic Radar Alarm with LED Ring & ESP32 Alerts"
+    "360° Ultrasonic Radar Alarm with LED Ring & ESP32 Alerts",
+    "Voice‑Alert OLED Mini Weather & Clock Station with Sunrise‑Sunset Timer"
   ],
   "photo_ids": [
     3921632,
@@ -110,6 +111,7 @@
     28240604,
     35686431,
     35686436,
-    6754842
+    6754842,
+    35652464
   ]
 }
