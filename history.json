@@ -58,7 +58,8 @@
     "360° Ultrasonic Radar Alarm with LED Ring & ESP32 Alerts",
     "Voice‑Alert OLED Mini Weather & Clock Station with Sunrise‑Sunset Timer",
     "Solar Power Bank with Adjustable USB‑C Output & Bluetooth Battery Tracker",
-    "Solar‑Kinetic OLED Mini Weather & Clock Hub with LoRa Forecast Icons"
+    "Solar‑Kinetic OLED Mini Weather & Clock Hub with LoRa Forecast Icons",
+    "Solar Power Hub with USB‑C PD, 12V Car Output & Bluetooth Battery Monitor"
   ],
   "photo_ids": [
     3921632,
@@ -116,6 +117,7 @@
     6754842,
     35652464,
     9799704,
-    9726074
+    9726074,
+    7286030
   ]
 }
