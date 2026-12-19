@@ -56,7 +56,8 @@
     "Smart Laundry Bin Monitor: Wi‑Fi Relay & Load Cell Alerts",
     "NFC‑Unlockable Speed‑Mode Mini RC Car with LED Mood Trail",
     "360° Ultrasonic Radar Alarm with LED Ring & ESP32 Alerts",
-    "Voice‑Alert OLED Mini Weather & Clock Station with Sunrise‑Sunset Timer"
+    "Voice‑Alert OLED Mini Weather & Clock Station with Sunrise‑Sunset Timer",
+    "Solar Power Bank with Adjustable USB‑C Output & Bluetooth Battery Tracker"
   ],
   "photo_ids": [
     3921632,
@@ -112,6 +113,7 @@
     35686431,
     35686436,
     6754842,
-    35652464
+    35652464,
+    9799704
   ]
 }
