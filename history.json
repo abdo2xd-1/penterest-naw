@@ -64,7 +64,8 @@
     "Gesture‑Controlled Color Mood Lamp with ESP32 & APDS‑9960 Sensor",
     "AI‑Smart Mini RC Car with TensorFlow‑Lite Object Detection & LED Alerts",
     "Cloud‑Logged RFID & Fingerprint Door Lock with ESP8266 & OLED",
-    "Bluetooth OLED Mini Weather & Clock Station with Plant Alerts"
+    "Bluetooth OLED Mini Weather & Clock Station with Plant Alerts",
+    "Voice‑Controlled Smart Mirror with Relay‑Driven Ambient LEDs"
   ],
   "photo_ids": [
     3921632,
@@ -128,6 +129,7 @@
     7562089,
     35673114,
     15589713,
-    39588509
+    39588509,
+    34054497
   ]
 }
