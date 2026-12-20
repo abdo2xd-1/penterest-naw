@@ -61,7 +61,8 @@
     "Solar‑Kinetic OLED Mini Weather & Clock Hub with LoRa Forecast Icons",
     "Solar Power Hub with USB‑C PD, 12V Car Output & Bluetooth Battery Monitor",
     "Pocket Game Boy‑Style Console in Vintage Game & Watch Shell – Pico Arcade",
-    "Gesture‑Controlled Color Mood Lamp with ESP32 & APDS‑9960 Sensor"
+    "Gesture‑Controlled Color Mood Lamp with ESP32 & APDS‑9960 Sensor",
+    "AI‑Smart Mini RC Car with TensorFlow‑Lite Object Detection & LED Alerts"
   ],
   "photo_ids": [
     3921632,
@@ -122,6 +123,7 @@
     9726074,
     7286030,
     6471821,
-    7562089
+    7562089,
+    35673114
   ]
 }
