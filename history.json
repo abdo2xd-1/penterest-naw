@@ -67,7 +67,8 @@
     "Bluetooth OLED Mini Weather & Clock Station with Plant Alerts",
     "Voice‑Controlled Smart Mirror with Relay‑Driven Ambient LEDs",
     "Wi‑Fi Relay‑Powered Smart Window Shade Controller – Sunlight & Voice",
-    "Lightning‑Aware OLED Weather & Clock Station with Wi‑Fi Alerts"
+    "Lightning‑Aware OLED Weather & Clock Station with Wi‑Fi Alerts",
+    "Dual‑Factor RFID & Fingerprint Safe Box with Tamper Alert"
   ],
   "photo_ids": [
     3921632,
@@ -134,6 +135,7 @@
     39588509,
     34054497,
     29871587,
-    4709377
+    4709377,
+    5474289
   ]
 }
