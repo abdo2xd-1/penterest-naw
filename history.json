@@ -66,7 +66,8 @@
     "Cloud‑Logged RFID & Fingerprint Door Lock with ESP8266 & OLED",
     "Bluetooth OLED Mini Weather & Clock Station with Plant Alerts",
     "Voice‑Controlled Smart Mirror with Relay‑Driven Ambient LEDs",
-    "Wi‑Fi Relay‑Powered Smart Window Shade Controller – Sunlight & Voice"
+    "Wi‑Fi Relay‑Powered Smart Window Shade Controller – Sunlight & Voice",
+    "Lightning‑Aware OLED Weather & Clock Station with Wi‑Fi Alerts"
   ],
   "photo_ids": [
     3921632,
@@ -132,6 +133,7 @@
     15589713,
     39588509,
     34054497,
-    29871587
+    29871587,
+    4709377
   ]
 }
