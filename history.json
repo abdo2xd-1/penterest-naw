@@ -65,7 +65,8 @@
     "AI‑Smart Mini RC Car with TensorFlow‑Lite Object Detection & LED Alerts",
     "Cloud‑Logged RFID & Fingerprint Door Lock with ESP8266 & OLED",
     "Bluetooth OLED Mini Weather & Clock Station with Plant Alerts",
-    "Voice‑Controlled Smart Mirror with Relay‑Driven Ambient LEDs"
+    "Voice‑Controlled Smart Mirror with Relay‑Driven Ambient LEDs",
+    "Wi‑Fi Relay‑Powered Smart Window Shade Controller – Sunlight & Voice"
   ],
   "photo_ids": [
     3921632,
@@ -130,6 +131,7 @@
     35673114,
     15589713,
     39588509,
-    34054497
+    34054497,
+    29871587
   ]
 }
