@@ -75,7 +75,8 @@
     "Solar‑Boost Mini RC Car: Dual‑Power, Live Battery Graph & LED Trail",
     "Ultrasonic Wave‑Pattern Alarm with Reactive LED Strip & Phone Push Alerts",
     "OLED Mini Weather & Clock Hub with Real‑Time Noise & Light Meter + Wi‑Fi Alerts",
-    "Tiny ESP32 OLED Weather & Clock Hub with Pressure Trend & OTA Config"
+    "Tiny ESP32 OLED Weather & Clock Hub with Pressure Trend & OTA Config",
+    "Thermal‑Mapping Mini RC Car – Infrared Floor Scan with Live OLED Heat Map"
   ],
   "photo_ids": [
     3921632,
@@ -150,6 +151,7 @@
     34908164,
     10222468,
     35673111,
-    32324512
+    32324512,
+    33792039
   ]
 }
