@@ -76,7 +76,8 @@
     "Ultrasonic Wave‑Pattern Alarm with Reactive LED Strip & Phone Push Alerts",
     "OLED Mini Weather & Clock Hub with Real‑Time Noise & Light Meter + Wi‑Fi Alerts",
     "Tiny ESP32 OLED Weather & Clock Hub with Pressure Trend & OTA Config",
-    "Thermal‑Mapping Mini RC Car – Infrared Floor Scan with Live OLED Heat Map"
+    "Thermal‑Mapping Mini RC Car – Infrared Floor Scan with Live OLED Heat Map",
+    "Solar-Powered Power Bank with Smart USB‑C PD & OLED Battery Gauge"
   ],
   "photo_ids": [
     3921632,
@@ -152,6 +153,7 @@
     10222468,
     35673111,
     32324512,
-    33792039
+    33792039,
+    36169778
   ]
 }
