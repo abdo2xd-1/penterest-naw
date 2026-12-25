@@ -81,7 +81,8 @@
     "ESP32‑Driven 64×32 RGB LED Matrix Audio Visualizer with Voice‑Reactive Themes",
     "Ultrasonic Landing Guard for Drones – Auto-Alert LED & Wi-Fi Notify",
     "Wearable LED Matrix Music Visualizer Necklace – Bluetooth Sync",
-    "Touchless Wave‑Activated Portable Bluetooth Speaker – ESP32 Gesture Control"
+    "Touchless Wave‑Activated Portable Bluetooth Speaker – ESP32 Gesture Control",
+    "AI‑Powered OLED Mini Weather & Clock Station with Lightning Alerts & Ambient Glow"
   ],
   "photo_ids": [
     3921632,
@@ -162,6 +163,7 @@
     39769071,
     7848351,
     4709378,
-    37368170
+    37368170,
+    34552791
   ]
 }
