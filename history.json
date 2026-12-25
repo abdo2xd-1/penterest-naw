@@ -79,7 +79,8 @@
     "Thermal‑Mapping Mini RC Car – Infrared Floor Scan with Live OLED Heat Map",
     "Solar-Powered Power Bank with Smart USB‑C PD & OLED Battery Gauge",
     "ESP32‑Driven 64×32 RGB LED Matrix Audio Visualizer with Voice‑Reactive Themes",
-    "Ultrasonic Landing Guard for Drones – Auto-Alert LED & Wi-Fi Notify"
+    "Ultrasonic Landing Guard for Drones – Auto-Alert LED & Wi-Fi Notify",
+    "Wearable LED Matrix Music Visualizer Necklace – Bluetooth Sync"
   ],
   "photo_ids": [
     3921632,
@@ -158,6 +159,7 @@
     33792039,
     36169778,
     39769071,
-    7848351
+    7848351,
+    4709378
   ]
 }
