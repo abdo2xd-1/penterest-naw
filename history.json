@@ -78,7 +78,8 @@
     "Tiny ESP32 OLED Weather & Clock Hub with Pressure Trend & OTA Config",
     "Thermal‑Mapping Mini RC Car – Infrared Floor Scan with Live OLED Heat Map",
     "Solar-Powered Power Bank with Smart USB‑C PD & OLED Battery Gauge",
-    "ESP32‑Driven 64×32 RGB LED Matrix Audio Visualizer with Voice‑Reactive Themes"
+    "ESP32‑Driven 64×32 RGB LED Matrix Audio Visualizer with Voice‑Reactive Themes",
+    "Ultrasonic Landing Guard for Drones – Auto-Alert LED & Wi-Fi Notify"
   ],
   "photo_ids": [
     3921632,
@@ -156,6 +157,7 @@
     32324512,
     33792039,
     36169778,
-    39769071
+    39769071,
+    7848351
   ]
 }
