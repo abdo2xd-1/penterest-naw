@@ -85,7 +85,8 @@
     "AI‑Powered OLED Mini Weather & Clock Station with Lightning Alerts & Ambient Glow",
     "Voice-Controlled Mini ESP32 RC Car with Mood-LED Trail",
     "Magnetic Snap‑On Solar Power Bank with Wireless Qi & E‑ink Battery Display",
-    "Foldable Solar Power Bank with USB‑C PD & LED Battery Indicator"
+    "Foldable Solar Power Bank with USB‑C PD & LED Battery Indicator",
+    "Hybrid Solar & Hand-Crank Power Bank with BLE Sharing"
   ],
   "photo_ids": [
     3921632,
@@ -170,6 +171,7 @@
     34552791,
     17782174,
     19895884,
-    9875444
+    9875444,
+    9799711
   ]
 }
