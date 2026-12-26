@@ -82,7 +82,8 @@
     "Ultrasonic Landing Guard for Drones – Auto-Alert LED & Wi-Fi Notify",
     "Wearable LED Matrix Music Visualizer Necklace – Bluetooth Sync",
     "Touchless Wave‑Activated Portable Bluetooth Speaker – ESP32 Gesture Control",
-    "AI‑Powered OLED Mini Weather & Clock Station with Lightning Alerts & Ambient Glow"
+    "AI‑Powered OLED Mini Weather & Clock Station with Lightning Alerts & Ambient Glow",
+    "Voice-Controlled Mini ESP32 RC Car with Mood-LED Trail"
   ],
   "photo_ids": [
     3921632,
@@ -164,6 +165,7 @@
     7848351,
     4709378,
     37368170,
-    34552791
+    34552791,
+    17782174
   ]
 }
