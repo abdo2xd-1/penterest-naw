@@ -89,7 +89,8 @@
     "Hybrid Solar & Hand-Crank Power Bank with BLE Sharing",
     "Ultrasonic Radar Art Wall: Motion-Triggered Light Canvas",
     "Tamagotchi‑Shell Retro Mini Gaming Console – Pocket Arcade",
-    "Wi‑Fi Relay‑Powered Smart Garage Door Opener with Voice Alerts"
+    "Wi‑Fi Relay‑Powered Smart Garage Door Opener with Voice Alerts",
+    "ESP32 8×8 RGB LED Matrix Audio Visualizer with Mood‑Sync Voice Control"
   ],
   "photo_ids": [
     3921632,
@@ -178,6 +179,7 @@
     9799711,
     35673115,
     6477216,
-    11623685
+    11623685,
+    8597316
   ]
 }
