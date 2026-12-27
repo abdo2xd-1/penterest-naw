@@ -86,7 +86,8 @@
     "Voice-Controlled Mini ESP32 RC Car with Mood-LED Trail",
     "Magnetic Snap‑On Solar Power Bank with Wireless Qi & E‑ink Battery Display",
     "Foldable Solar Power Bank with USB‑C PD & LED Battery Indicator",
-    "Hybrid Solar & Hand-Crank Power Bank with BLE Sharing"
+    "Hybrid Solar & Hand-Crank Power Bank with BLE Sharing",
+    "Ultrasonic Radar Art Wall: Motion-Triggered Light Canvas"
   ],
   "photo_ids": [
     3921632,
@@ -172,6 +173,7 @@
     17782174,
     19895884,
     9875444,
-    9799711
+    9799711,
+    35673115
   ]
 }
