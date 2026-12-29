@@ -92,7 +92,8 @@
     "Wi‑Fi Relay‑Powered Smart Garage Door Opener with Voice Alerts",
     "ESP32 8×8 RGB LED Matrix Audio Visualizer with Mood‑Sync Voice Control",
     "Bluetooth Tube Amp in Vintage Glass Jar – Portable Hi‑Fi Sound",
-    "Gesture‑Powered Smart Coffee Mug Warmer with ESP32 & Thermistor"
+    "Gesture‑Powered Smart Coffee Mug Warmer with ESP32 & Thermistor",
+    "Bluetooth-Sync LED Matrix Shirt – Real-Time Music Visualizer Wearable"
   ],
   "photo_ids": [
     3921632,
@@ -184,6 +185,7 @@
     11623685,
     8597316,
     40012867,
-    8108712
+    8108712,
+    9783354
   ]
 }
