@@ -93,7 +93,8 @@
     "ESP32 8×8 RGB LED Matrix Audio Visualizer with Mood‑Sync Voice Control",
     "Bluetooth Tube Amp in Vintage Glass Jar – Portable Hi‑Fi Sound",
     "Gesture‑Powered Smart Coffee Mug Warmer with ESP32 & Thermistor",
-    "Bluetooth-Sync LED Matrix Shirt – Real-Time Music Visualizer Wearable"
+    "Bluetooth-Sync LED Matrix Shirt – Real-Time Music Visualizer Wearable",
+    "Solar‑Powered 16×16 RGB LED Matrix Music Visualizer with Wi‑Fi Light‑Show Scheduler"
   ],
   "photo_ids": [
     3921632,
@@ -186,6 +187,7 @@
     8597316,
     40012867,
     8108712,
-    9783354
+    9783354,
+    12675592
   ]
 }
