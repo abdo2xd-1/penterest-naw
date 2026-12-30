@@ -95,7 +95,8 @@
     "Gesture‑Powered Smart Coffee Mug Warmer with ESP32 & Thermistor",
     "Bluetooth-Sync LED Matrix Shirt – Real-Time Music Visualizer Wearable",
     "Solar‑Powered 16×16 RGB LED Matrix Music Visualizer with Wi‑Fi Light‑Show Scheduler",
-    "Interactive Floor Tile RGB LED Matrix Audio Visualizer with Pressure & Beat Sync"
+    "Interactive Floor Tile RGB LED Matrix Audio Visualizer with Pressure & Beat Sync",
+    "Wi‑Fi Weather‑Aware RGB LED Matrix Audio Visualizer"
   ],
   "photo_ids": [
     3921632,
@@ -190,6 +191,7 @@
     8108712,
     9783354,
     12675592,
-    5532986
+    5532986,
+    35686442
   ]
 }
