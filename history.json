@@ -98,7 +98,8 @@
     "Interactive Floor Tile RGB LED Matrix Audio Visualizer with Pressure & Beat Sync",
     "Wi‑Fi Weather‑Aware RGB LED Matrix Audio Visualizer",
     "Wi‑Fi Relay‑Powered Smart Light Switch with Real‑Time Energy Monitor",
-    "Kinetic-Boost Mini RC Car with Supercapacitor & OLED Speedometer"
+    "Kinetic-Boost Mini RC Car with Supercapacitor & OLED Speedometer",
+    "Neon Floppy‑Disk Retro Mini Gaming Console – ESP32 Pocket Arcade"
   ],
   "photo_ids": [
     3921632,
@@ -196,6 +197,7 @@
     5532986,
     35686442,
     32391505,
-    37368175
+    37368175,
+    11272008
   ]
 }
