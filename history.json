@@ -99,7 +99,8 @@
     "Wi‑Fi Weather‑Aware RGB LED Matrix Audio Visualizer",
     "Wi‑Fi Relay‑Powered Smart Light Switch with Real‑Time Energy Monitor",
     "Kinetic-Boost Mini RC Car with Supercapacitor & OLED Speedometer",
-    "Neon Floppy‑Disk Retro Mini Gaming Console – ESP32 Pocket Arcade"
+    "Neon Floppy‑Disk Retro Mini Gaming Console – ESP32 Pocket Arcade",
+    "Handheld NFC‑Trigger RGB LED Matrix Music Visualizer with ESP32"
   ],
   "photo_ids": [
     3921632,
@@ -198,6 +199,7 @@
     35686442,
     32391505,
     37368175,
-    11272008
+    11272008,
+    35652457
   ]
 }
