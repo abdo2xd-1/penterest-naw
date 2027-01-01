@@ -103,7 +103,8 @@
     "Handheld NFC‑Trigger RGB LED Matrix Music Visualizer with ESP32",
     "OLED Mini Weather & Clock Station with Real-Time AQI & Pollen Alerts",
     "Bluetooth‑Controlled Mini RC Car with Pixel‑Art Face & Sound FX",
-    "OLED Mini Weather & Clock Hub with Satellite Pass & Moon Phase Alerts"
+    "OLED Mini Weather & Clock Hub with Satellite Pass & Moon Phase Alerts",
+    "Bluetooth‑Enabled Ultrasonic Doorstep Guard with Haptic Alerts"
   ],
   "photo_ids": [
     3921632,
@@ -206,6 +207,7 @@
     35652457,
     35652412,
     16267987,
-    35673109
+    35673109,
+    7089036
   ]
 }
