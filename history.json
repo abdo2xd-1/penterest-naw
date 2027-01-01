@@ -102,7 +102,8 @@
     "Neon Floppy‑Disk Retro Mini Gaming Console – ESP32 Pocket Arcade",
     "Handheld NFC‑Trigger RGB LED Matrix Music Visualizer with ESP32",
     "OLED Mini Weather & Clock Station with Real-Time AQI & Pollen Alerts",
-    "Bluetooth‑Controlled Mini RC Car with Pixel‑Art Face & Sound FX"
+    "Bluetooth‑Controlled Mini RC Car with Pixel‑Art Face & Sound FX",
+    "OLED Mini Weather & Clock Hub with Satellite Pass & Moon Phase Alerts"
   ],
   "photo_ids": [
     3921632,
@@ -204,6 +205,7 @@
     11272008,
     35652457,
     35652412,
-    16267987
+    16267987,
+    35673109
   ]
 }
