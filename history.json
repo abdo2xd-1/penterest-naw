@@ -104,7 +104,8 @@
     "OLED Mini Weather & Clock Station with Real-Time AQI & Pollen Alerts",
     "Bluetooth‑Controlled Mini RC Car with Pixel‑Art Face & Sound FX",
     "OLED Mini Weather & Clock Hub with Satellite Pass & Moon Phase Alerts",
-    "Bluetooth‑Enabled Ultrasonic Doorstep Guard with Haptic Alerts"
+    "Bluetooth‑Enabled Ultrasonic Doorstep Guard with Haptic Alerts",
+    "Solar‑Powered RFID & Fingerprint Smart Safe with Voice Alerts & OTA Updates"
   ],
   "photo_ids": [
     3921632,
@@ -208,6 +209,7 @@
     35652412,
     16267987,
     35673109,
-    7089036
+    7089036,
+    32633641
   ]
 }
